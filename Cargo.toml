@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "./src_rs/application",
+    "./src_rs/vcmp_core"
+]
+
+resolver = "3"
